@@ -55,7 +55,7 @@ assetsSummary:
   - Position
   - ProcessingModule
   - OptogeneticSeries
-citation: Valero, Manuel;  Zutshi, Ipshita; Yoon, Euisik; Buzsáki, György (2026) Probing
+citation: Valero, Manuel; Zutshi, Ipshita; Yoon, Euisik; Buzsáki, György (2026) Probing
   subthreshold dynamics of hippocampal neurons by pulsed optogenetics (Version draft)
   [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/000568/draft
 contributor:
@@ -89,7 +89,7 @@ contributor:
     schemaKey: Affiliation
   identifier: 0000-0001-8180-0816
   includeInCitation: true
-  name: ' Zutshi, Ipshita'
+  name: Zutshi, Ipshita
   roleName:
   - dcite:Methodology
   - dcite:Author
