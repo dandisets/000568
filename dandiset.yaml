@@ -38,8 +38,8 @@ assetsSummary:
     schemaKey: MeasurementTechniqueType
   - name: multi electrode extracellular electrophysiology recording technique
     schemaKey: MeasurementTechniqueType
-  numberOfBytes: 834218646884
-  numberOfFiles: 197
+  numberOfBytes: 884717831293
+  numberOfFiles: 198
   numberOfSubjects: 4
   schemaKey: AssetsSummary
   species:
