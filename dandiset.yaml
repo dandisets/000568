@@ -38,8 +38,8 @@ assetsSummary:
     schemaKey: MeasurementTechniqueType
   - name: multi electrode extracellular electrophysiology recording technique
     schemaKey: MeasurementTechniqueType
-  numberOfBytes: 729085000180
-  numberOfFiles: 156
+  numberOfBytes: 762220772262
+  numberOfFiles: 165
   numberOfSubjects: 4
   schemaKey: AssetsSummary
   species:
@@ -50,11 +50,11 @@ assetsSummary:
   - LFP
   - Units
   - SpatialSeries
+  - OptogeneticSeries
   - ElectrodeGroup
   - ElectricalSeries
   - Position
   - ProcessingModule
-  - OptogeneticSeries
 citation: Valero, Manuel; Zutshi, Ipshita; Yoon, Euisik; Buzsáki, György (2026) Probing
   subthreshold dynamics of hippocampal neurons by pulsed optogenetics (Version draft)
   [Data set]. DANDI Archive. https://dandiarchive.org/dandiset/000568/draft
