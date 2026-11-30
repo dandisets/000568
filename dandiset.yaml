@@ -19,8 +19,6 @@ assetsSummary:
     schemaKey: ApproachType
   - name: electrophysiological approach
     schemaKey: ApproachType
-  - name: optogenetic approach
-    schemaKey: ApproachType
   dataStandard:
   - identifier: RRID:SCR_015242
     name: Neurodata Without Borders (NWB)
@@ -38,8 +36,8 @@ assetsSummary:
     schemaKey: MeasurementTechniqueType
   - name: multi electrode extracellular electrophysiology recording technique
     schemaKey: MeasurementTechniqueType
-  numberOfBytes: 1225309423570
-  numberOfFiles: 202
+  numberOfBytes: 1121673833142
+  numberOfFiles: 93
   numberOfSubjects: 4
   schemaKey: AssetsSummary
   species:
@@ -50,7 +48,6 @@ assetsSummary:
   - LFP
   - Units
   - SpatialSeries
-  - OptogeneticSeries
   - ElectrodeGroup
   - ElectricalSeries
   - Position
