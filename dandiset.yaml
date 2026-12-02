@@ -36,8 +36,8 @@ assetsSummary:
     schemaKey: MeasurementTechniqueType
   - name: signal filtering technique
     schemaKey: MeasurementTechniqueType
-  numberOfBytes: 1094978098243
-  numberOfFiles: 93
+  numberOfBytes: 1118753884026
+  numberOfFiles: 92
   numberOfSubjects: 4
   schemaKey: AssetsSummary
   species:
@@ -229,13 +229,29 @@ description: "Understanding how excitatory (E) and inhibitory (I) inputs are int
   of both place cells and unmasked preexisting place fields of non–place cells during
   track running. Thus, indirect probing of subthreshold dynamics in neuronal populations
   permits the disclosing of preexisting assemblies and modes of neuronal operations.\n
-  \nOne session of the earlier version is not included: fCamk2 201015_sess4. In its
-  first sub-session the amplifier, auxiliary and supply files hold twice as many samples
-  as the timing, digital and analog input files, so the electrophysiology and the
-  spike times after that point are offset by 3,955.456 s from the behavior and the
-  epochs. Which half of the recording is correct cannot be told from the files. Version
-  0.230705.1633 still holds the earlier conversion of this session, which has the
-  same offset."
+  \nThis dataset holds 27 recording sessions from four mice: fCamk1 (8 sessions),
+  fCamk2 (3), fCamk3 (11) and fCamk5 (5). The sessions were chosen by the lab for
+  this dataset. The paper's unit counts (966 classified units, 822 putative pyramidal
+  cells and 144 putative interneurons) come from the fCamk1 and fCamk3 sessions. The
+  fCamk2 and fCamk5 sessions are further recordings from the same experiment, and
+  their units do not enter those counts.\n\nEach session follows the blocks of the
+  paper's Fig. S7D: a home-cage baseline, home-cage stimulation, the linear maze,
+  post-track stimulation and a post-track baseline. Every fCamk3 and fCamk5 session
+  then continues with a second half after an injection, with its own home-cage, stimulation
+  and maze blocks: 100 ul of DMSO in 7 sessions and 100 ul of CNO (5 mg/kg) in 9.
+  The paper does not analyse these blocks. In each file the epochs table names them
+  (behavioral_paradigm CNOPre to CNOPost, or DMSOPre to DMSOPost) and gives the injection
+  in its notes.\n\nThe fCamk2 sessions have no cell types, no identity of the stimulated
+  uLED for each pulse (only the pulse times), and no linearized position or trials.
+  Session fCamk5 210406_sess10 has no cell types or light-response labels, because
+  the lab's cell-type file describes a different spike sorting from the one in the
+  file.\n\nOne session of the earlier version is not included: fCamk2 201015_sess4.
+  In its first sub-session the amplifier, auxiliary and supply files hold twice as
+  many samples as the timing, digital and analog input files, so the electrophysiology
+  and the spike times after that point are offset by 3,955.456 s from the behavior
+  and the epochs. Which half of the recording is correct cannot be told from the files.
+  Version 0.230705.1633 still holds the earlier conversion of this session, which
+  has the same offset."
 ethicsApproval: []
 id: DANDI:000568/draft
 identifier: DANDI:000568
