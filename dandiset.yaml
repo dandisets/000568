@@ -36,8 +36,8 @@ assetsSummary:
     schemaKey: MeasurementTechniqueType
   - name: signal filtering technique
     schemaKey: MeasurementTechniqueType
-  numberOfBytes: 1118753884026
-  numberOfFiles: 92
+  numberOfBytes: 1119655704107
+  numberOfFiles: 101
   numberOfSubjects: 4
   schemaKey: AssetsSummary
   species:
